@@ -88,8 +88,8 @@ const PROJECTS = [
     tools: [],
     timeline: [],
     context: [
-      ['소프트웨어학부 학생회 홍보부원으로 활동했습니다. 학과 행사, 워크숍, 학생 커뮤니케이션 전반의 콘텐츠 기획과 비주얼 제작을 이끌었고, 학과의 외부 채널에 일관된 시각 언어를 구축했습니다.',
-       "Served as a member of the Public Relations team for the Software Engineering Student Council. Led content planning and visual production across academic events, workshops, and student communications, developing a consistent visual language for the department's public-facing channels."]
+      ['소프트웨어학부 학생회 홍보부원으로 활동했습니다. 학과 행사, 워크숍, 학생 커뮤니케이션 전반의 카드뉴스 콘텐츠 내용 작성과 프레젠테이션 제작, 홍보물 제작에 참여했습니다.',
+       "Served as a member of the Public Relations team for the Software Engineering Student Council. Contributed to writing card news content and producing presentations and promotional materials for department events, workshops, and student communications."]
     ],
     process: [],
     result: [],
@@ -133,12 +133,12 @@ const PROJECTS = [
     tools: [],
     timeline: ['2026.06 — 2026.09'],
     context: [
-      ['영어 및 한국어로 다양한 유형의 AI 생성 응답을 평가하고 개선했습니다.',
-       'Evaluated and refined AI-generated responses across diverse task types in English and Korean.'],
-      ['대규모 언어 모델 학습 데이터 파이프라인을 위한 이중 언어 품질 평가를 수행했습니다.',
-       'Provided bilingual quality assessments to support large language model training data pipelines.'],
-      ['선별적 심사 과정을 통해 합류했습니다.',
-       'Onboarded through a competitive screening process with a selective acceptance rate.']
+      ['DataAnnotation과 Outlier에서 한·영 이중언어 평가자로 일하며, 대규모 언어 모델 학습에 쓰이는 AI 응답의 품질을 평가하고 개선했습니다. 선별적 심사 과정을 거쳐 합류했습니다.',
+       'Worked as a bilingual Korean–English evaluator for DataAnnotation and Outlier, evaluating and refining AI responses used to train large language models. Joined through a selective screening process.'],
+      ['각 회사가 요구하는 평가 기준에 맞춰 응답을 검토하고, 왜 그렇게 판단했는지를 설명하는 근거(rationale)를 작성했습니다.',
+       'Reviewed responses against the criteria each company set, and wrote rationales explaining the reasoning behind each judgement.'],
+      ['이 과정에서 AI가 사실이 아닌 내용을 그럴듯하게 지어낼 수 있다는 것(hallucination)을 직접 확인했습니다. 반대로 모델이 틀린 답을 하도록 일부러 유도하는 프롬프트를 작성하는 과제에서는 여러 번 시도하고도 끝내 틀리게 만들지 못했고, 모델의 빠른 성장 속도와 완성도를 체감했습니다.',
+       'Saw first-hand how AI can hallucinate and be wrong in a convincing way. On a task to write prompts that would lead a model into a wrong answer, repeated attempts ended without success, which made clear how capable these models have become and how fast they are improving.']
     ],
     process: [],
     result: [],
