@@ -199,7 +199,7 @@ const PROJECTS = [
     id: 'prize-pilot',
     size: 'medium',
     title: 'Prize Pilot',
-    summary: ['공모전 수집부터 초안 검수까지 자동화', 'Automating contests from discovery to draft review'],
+    summary: ['공모전 수집, 관리 대시보드', 'A dashboard for collecting and managing contests'],
     cover: { src: 'pic/projects/prize-pilot/cover.jpg' },
     role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
     tools: ['Python', 'Next.js', 'Supabase', 'Claude API', 'GitHub Actions'],
@@ -207,8 +207,8 @@ const PROJECTS = [
     context: [
       ['Python 크롤러로 위비티·씽굿·링커리어·요즘것들·연세대 미래캠퍼스 공지 5곳의 공모전을 GitHub Actions로 주 1회 자동 수집하고, 여러 사이트에 중복 게시된 공모전을 하나로 병합합니다.',
        'A Python crawler collects contests from 5 sources (Wevity, ThinkContest, Linkareer, Allforyoung, Yonsei Mirae notices) once a week via GitHub Actions, merging duplicates posted across sites.'],
-      ['Claude AI로 요구사항 추출, 초안 작성, 검수를 자동화했습니다.',
-       'Requirement extraction, first drafts and review are automated with Claude AI.']
+      ['참가 대상, 분야, 상금 종류 같은 조건을 설정해 관련이 적은 공모전은 제외하고 크롤링할 수 있습니다.',
+       'Conditions such as eligibility, category and prize type can be set so the crawler skips less relevant contests.']
     ],
     process: [],
     result: [],
@@ -223,7 +223,7 @@ const PROJECTS = [
     size: 'large',
     title: ['맥길 대학교 교환학생', 'McGill University Exchange'],
     summary: ['몬트리올에서 보낸 소프트웨어 공학 교환 학기', 'A software engineering semester in Montreal'],
-    cover: { src: '' },
+    cover: { src: 'pic/projects/mcgill-exchange/logo.png', logo: true },
     role: [['교환학생', 'Exchange student']],
     org: [['맥길 대학교', 'McGill University'], ['캐나다 몬트리올', 'Montreal, Canada']],
     tools: [],
@@ -234,9 +234,6 @@ const PROJECTS = [
     ],
     process: [],
     result: [],
-    images: [
-      { src: '', caption: ['캠퍼스', 'Campus'] },
-      { src: '', caption: ['몬트리올', 'Montreal'] }
-    ]
+    images: []
   }
 ];
