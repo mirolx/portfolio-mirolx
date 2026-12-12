@@ -148,22 +148,24 @@ const PROJECTS = [
     id: 'softeditools',
     size: 'half',
     title: 'SoftEdiTools',
-    summary: ['9가지 기능을 담은 온라인 유틸리티 모음', 'Nine simple online tools in one place'],
-    cover: { src: '' },
+    summary: ['11가지 기능을 담은 온라인 유틸리티 모음', 'Eleven simple online tools in one place'],
+    cover: { src: 'pic/projects/softeditools/cover.jpg' },
     role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build'], ['배포 · SEO', 'Launch & SEO']],
     tools: ['Claude Code', 'Vercel'],
     timeline: ['2026'],
     link: { url: 'https://softeditools.com', label: ['사이트 보기', 'Visit site'] },
     context: [
-      ['AI 어시스턴트(Claude Code)와의 협업을 통해 아이디어를 빠르게 MVP로 구현한 1인 유틸리티 SaaS 프로젝트입니다. 9가지 유틸리티 기능을 기획·구현하고, Vercel을 통한 배포와 SEO 설정까지 서비스 런칭 과정을 직접 수행했습니다.',
-       'A solo-built utility SaaS web app developed in collaboration with AI (Claude Code). Planned and implemented 9 utility features, and handled deployment via Vercel and SEO setup end to end.']
+      ['웹개발과 퍼블리싱의 전과정을 경험하는 것을 목표로 하며 AI 어시스턴트(Claude Code)와의 협업을 통해 아이디어를 빠르게 MVP로 구현한 1인 유틸리티 SaaS 프로젝트입니다. 11가지 유틸리티 기능을 기획·구현하고, Vercel을 통한 배포와 도메인 연결, SEO 설정까지 웹서비스 런칭 과정을 직접 수행했습니다.',
+       'A solo utility SaaS project, set up to experience the full process of web development and publishing, and taken quickly from idea to MVP in collaboration with an AI assistant (Claude Code). Planned and implemented 11 utility features, and handled the launch end to end: deployment on Vercel, domain connection and SEO setup.']
     ],
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['메인 화면', 'Home'], wide: true },
-      { src: '', caption: ['도구 화면', 'A tool in use'] },
-      { src: '', caption: ['모바일 화면', 'Mobile'] }
+      { src: 'pic/projects/softeditools/home.jpg', caption: ['11가지 도구를 모은 메인 화면', 'Home, with all 11 tools'], wide: true },
+      { src: 'pic/projects/softeditools/palette-finder.jpg', caption: ['이미지에서 색을 뽑아주는 팔레트 도구', 'Palette Finder pulls colours from an image'] },
+      { src: 'pic/projects/softeditools/word-counter.jpg', caption: ['입력하는 대로 세어주는 단어 수 세기', 'Word Counter updates as you type'] },
+      { src: 'pic/projects/softeditools/unit-converter.jpg', caption: ['단위 변환기', 'Unit Converter'] },
+      { src: 'pic/projects/softeditools/mobile.jpg', caption: ['모바일 화면', 'On mobile'] }
     ]
   },
   {
