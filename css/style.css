@@ -630,7 +630,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .contact-detail span { font-size: 0.96rem; color: var(--text-sec); transition: color var(--t-fast); }
 .contact-detail a:hover { color: var(--accent); text-decoration: underline; }
 
-.social-links { margin-top: 3rem; }
 .social-link {
   display: flex;
   align-items: center;
@@ -647,43 +646,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .social-link-url  { font-size: 0.85rem; }
 .social-arrow { font-size: 0.8rem; opacity: 0; transition: opacity var(--t-fast), transform var(--t-fast); }
 .social-link:hover .social-arrow { opacity: 1; transform: translateX(4px); }
-
-/* Contact form */
-.contact-form { display: flex; flex-direction: column; gap: 2rem; }
-.form-group { display: flex; flex-direction: column; gap: 0.55rem; }
-.form-group label {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-.form-group input,
-.form-group textarea {
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid var(--border);
-  padding: 0.7rem 0;
-  color: var(--text);
-  font-family: var(--font-body);
-  font-size: 1rem;
-  outline: none;
-  width: 100%;
-  transition: border-color var(--t-fast);
-  -webkit-appearance: none;
-  resize: none;
-}
-.form-group input::placeholder,
-.form-group textarea::placeholder { color: var(--text-muted); opacity: 0.45; }
-.form-group input:focus,
-.form-group textarea:focus { border-color: var(--accent); }
-.form-group textarea { min-height: 130px; }
-
-.form-success {
-  display: none;
-  padding: 1.1rem 1.4rem;
-  border: 1px solid var(--accent);
-  color: var(--accent);
-  font-size: 0.875rem;
-  border-radius: 2px;
-}
 
 /* ===========================
    Footer

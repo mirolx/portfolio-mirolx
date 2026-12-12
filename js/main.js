@@ -14,13 +14,6 @@ function applyLang(lang) {
     if (val !== null) el.innerHTML = val;
   });
 
-  // Swap placeholder text
-  document.querySelectorAll('[data-ko-placeholder]').forEach(el => {
-    el.placeholder = lang === 'ko'
-      ? el.getAttribute('data-ko-placeholder')
-      : el.getAttribute('data-en-placeholder');
-  });
-
   // Update toggle active state
   document.querySelectorAll('.lang-opt').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -162,21 +155,6 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
 document.querySelectorAll('.reveal, .reveal-s').forEach(el => observer.observe(el));
-
-/* ===========================
-   Contact form
-   =========================== */
-const form    = document.getElementById('contactForm');
-const success = document.getElementById('formSuccess');
-
-if (form) {
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    form.style.display = 'none';
-    if (success) success.style.display = 'block';
-  });
-}
-
 
 /* ===========================
    Footer — "click to copy email" pill
