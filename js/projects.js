@@ -173,7 +173,7 @@ const PROJECTS = [
     size: 'half',
     title: 'Creator Dashboard',
     summary: ['콘텐츠 기획부터 업로드까지 한곳에서', 'From content idea to upload in one place'],
-    cover: { src: '' },
+    cover: { src: 'pic/projects/creator-dashboard/cover.jpg' },
     role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
     tools: ['Next.js', 'React', 'TypeScript', 'Supabase', 'YouTube Data API'],
     timeline: ['2026'],
@@ -181,15 +181,19 @@ const PROJECTS = [
     context: [
       ['유튜브·인스타그램 콘텐츠 기획과 일정 관리를 노션으로 하다가, 필요에 맞춰 AI와 협업해 직접 만든 올인원 크리에이터 워크플로우 대시보드입니다.',
        'An all-in-one creator workflow dashboard, built in collaboration with AI after outgrowing Notion for YouTube and Instagram content planning.'],
-      ['업로드 일정과 체크리스트, 칸반 형태의 편집 진행 상태 관리, YouTube Data API 기반 트렌드 추천, 아이디어·레퍼런스·해시태그 보관 기능을 하나로 통합했습니다.',
-       'Combines upload schedules and checklists, kanban-style editing progress tracking, YouTube Data API-based trend recommendations, and idea, reference and hashtag storage in a single tool.']
+      ['아이디어부터 게시까지 5단계로 관리하는 콘텐츠 파이프라인과 월간 캘린더, 체크리스트, YouTube Data API 기반 트렌드 추천, 아이디어 보관 기능을 하나로 통합했습니다.',
+       'Combines a five-stage content pipeline from idea to published, a monthly calendar, checklists, YouTube Data API-based trend recommendations and idea storage in a single tool.'],
+      ['파이프라인에 만든 프로젝트는 버튼 한 번으로 Notion 콘텐츠 DB에 페이지를 만들 수 있고, 이후 대시보드에서 제목·단계·날짜를 바꾸면 Notion에도 자동으로 반영되는 단방향 연동을 구현했습니다.',
+       'Built a one-way Notion sync: one click turns a pipeline project into a page in a Notion content database, and later changes to its title, stage or dates in the dashboard carry over to Notion automatically.']
     ],
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['대시보드', 'Dashboard'], wide: true },
-      { src: '', caption: ['편집 진행 칸반', 'Editing kanban'] },
-      { src: '', caption: ['트렌드 추천', 'Trend recommendations'] }
+      { src: 'pic/projects/creator-dashboard/home.jpg', caption: ['이번 주 일정과 체크리스트, 단계별 진행 상황을 모은 홈 (화면 속 콘텐츠는 예시)', 'Home: this week, a checklist and progress by stage (sample content shown)'], wide: true },
+      { src: 'pic/projects/creator-dashboard/pipeline.jpg', caption: ['아이디어부터 게시까지 5단계 파이프라인', 'A five-stage pipeline from idea to published'] },
+      { src: 'pic/projects/creator-dashboard/calendar.jpg', caption: ['촬영·편집·업로드 날짜를 한눈에 보는 캘린더', 'Calendar of shoot, edit and upload dates'] },
+      { src: 'pic/projects/creator-dashboard/explore.jpg', caption: ['트렌드 추천과 고정한 아이디어, 빠른 메모', 'Trend recommendations, pinned ideas and quick notes'] },
+      { src: 'pic/projects/creator-dashboard/mobile.jpg', caption: ['모바일 화면', 'On mobile'] }
     ]
   },
   {
