@@ -39,6 +39,9 @@
 
   --footer-bg: #0A0A0B;
   --pill:      #FFD000;
+  --select:    #1C6EF2;  /* 홈 이름의 텍스트 선택 효과 */
+  --sel-bar:   clamp(2px, 0.25vw, 3px);
+  --sel-dot:   clamp(12px, 1.5vw, 20px);
   --sheet-r:   clamp(1.75rem, 4vw, 3.5rem);
 
   --nav-h:    72px;
@@ -247,7 +250,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--nav-h) var(--gutter) 4rem;
+  padding: calc(var(--nav-h) + 1.25rem) var(--gutter) 4rem;
   position: relative;
   overflow: hidden;
 }
@@ -269,7 +272,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero-eyebrow {
   font-size: 0.85rem;
   color: var(--text-muted);
-  margin-bottom: 1.75rem;
+  margin-bottom: clamp(5.75rem, 9vw, 8rem); /* room for the selection menu */
 }
 
 .hero-name {
@@ -277,7 +280,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.01em;
-  margin-bottom: 2rem;
+  margin-bottom: clamp(2.5rem, 4vw, 3.5rem);
   text-wrap: wrap;
 }
 
@@ -298,6 +301,54 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (prefers-reduced-motion: reduce) {
   .hero-name .caret { display: none; }
 }
+
+/* Hero name — once typed, it looks like text selected on an iPhone (decoration only) */
+.hero-name.done .caret { display: none; }
+.sel { position: relative; display: inline-block; white-space: nowrap; }
+.sel::before {                       /* highlight with its two edge bars */
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: -0.1em -0.1em -0.12em;
+  background: rgba(28,110,242,0.2);
+  border: solid var(--select);
+  border-width: 0 var(--sel-bar);
+}
+.sel::after {                        /* round handles: top left and bottom right */
+  content: '';
+  position: absolute;
+  inset: calc(-0.1em - var(--sel-dot) * 0.8) calc(-0.1em - (var(--sel-dot) - var(--sel-bar)) / 2) calc(-0.12em - var(--sel-dot) * 0.8);
+  background:
+    radial-gradient(circle closest-side, var(--select) 94%, transparent) 0 0 / var(--sel-dot) var(--sel-dot) no-repeat,
+    radial-gradient(circle closest-side, var(--select) 94%, transparent) 100% 100% / var(--sel-dot) var(--sel-dot) no-repeat;
+}
+.sel-menu {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.1em + clamp(1.35rem, 2.5vw, 2.2rem));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  border-radius: 0.8em;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(10,10,20,0.05), 0 8px 28px rgba(10,10,20,0.14);
+  font-size: clamp(0.82rem, 1.3vw, 1.05rem);
+  line-height: 1;
+  letter-spacing: 0;
+}
+.sel-menu > * { padding: 0.85em 1.05em; }
+.sel-menu > * + * { border-left: 1px solid #E6E6EA; }
+.sel-paste { position: relative; }
+.sel-menu .sel-more { width: calc(1em + 1.5em); height: 2.7em; padding: 0 0.75em; }
+.sel-cursor {
+  position: absolute;
+  z-index: 1;
+  left: 68%; top: 56%;
+  width: clamp(28px, 3.3vw, 46px);
+  height: auto;
+}
+.sel::before, .sel::after, .sel-menu { opacity: 0; transition: opacity 0.3s ease; }
+.done .sel::before, .done .sel::after, .done .sel-menu { opacity: 1; }
 
 .hero-headline {
   font-family: var(--font-head);
@@ -345,6 +396,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   background: linear-gradient(to bottom, var(--accent), transparent);
   animation: scrollPulse 2.2s ease-in-out infinite;
 }
+@media (max-height: 690px) { .hero-scroll { display: none; } } /* would run into the button */
 @keyframes scrollPulse {
   0%, 100% { opacity: 0.25; }
   50%       { opacity: 0.8; }
