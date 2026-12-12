@@ -201,7 +201,7 @@ const PROJECTS = [
     size: 'medium',
     title: 'Prize Pilot',
     summary: ['공모전 수집부터 초안 검수까지 자동화', 'Automating contests from discovery to draft review'],
-    cover: { src: '' },
+    cover: { src: 'pic/projects/prize-pilot/cover.jpg' },
     role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
     tools: ['Python', 'Next.js', 'Supabase', 'Claude API', 'GitHub Actions'],
     timeline: ['2026.11'],
@@ -214,9 +214,9 @@ const PROJECTS = [
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['공모전 목록', 'Contest list'], wide: true },
-      { src: '', caption: ['자동화 흐름', 'Automation flow'] },
-      { src: '', caption: ['초안 작성과 검수', 'Drafting and review'] }
+      { src: 'pic/projects/prize-pilot/home.jpg', caption: ['진행 중인 공모전의 기대 상금과 마감을 모은 홈 (화면 속 공모전은 예시)', 'Home: expected prize value and upcoming deadlines (sample contests shown)'], wide: true },
+      { src: 'pic/projects/prize-pilot/explore.jpg', caption: ['시간당 기대 상금 순으로 등급을 매긴 공모전 목록', 'Contests graded and ranked by expected prize per hour'] },
+      { src: 'pic/projects/prize-pilot/pipeline.jpg', caption: ['도전 결정부터 접수까지 단계별로 보는 파이프라인', 'Pipeline from decision to submission'] }
     ]
   },
   {
