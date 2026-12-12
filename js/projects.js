@@ -181,8 +181,8 @@ const PROJECTS = [
     context: [
       ['유튜브·인스타그램 콘텐츠 기획과 일정 관리를 노션으로 하다가, 필요에 맞춰 AI와 협업해 직접 만든 올인원 크리에이터 워크플로우 대시보드입니다.',
        'An all-in-one creator workflow dashboard, built in collaboration with AI after outgrowing Notion for YouTube and Instagram content planning.'],
-      ['아이디어부터 게시까지 5단계로 관리하는 콘텐츠 파이프라인과 월간 캘린더, 체크리스트, YouTube Data API 기반 트렌드 추천, 아이디어 보관 기능을 하나로 통합했습니다.',
-       'Combines a five-stage content pipeline from idea to published, a monthly calendar, checklists, YouTube Data API-based trend recommendations and idea storage in a single tool.'],
+      ['아이디어부터 게시까지 5단계로 관리하는 콘텐츠 파이프라인과 월간 캘린더, 체크리스트, YouTube Data API 기반 트렌드 추천, 아이디어 보관, Notion 연동을 하나로 통합했습니다.',
+       'Combines a five-stage content pipeline from idea to published, a monthly calendar, checklists, YouTube Data API-based trend recommendations, idea storage and Notion sync in a single tool.'],
       ['파이프라인에 만든 프로젝트는 버튼 한 번으로 Notion 콘텐츠 DB에 페이지를 만들 수 있고, 이후 대시보드에서 제목·단계·날짜를 바꾸면 Notion에도 자동으로 반영되는 단방향 연동을 구현했습니다.',
        'Built a one-way Notion sync: one click turns a pipeline project into a page in a Notion content database, and later changes to its title, stage or dates in the dashboard carry over to Notion automatically.']
     ],
