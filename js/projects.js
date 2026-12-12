@@ -83,7 +83,7 @@ const PROJECTS = [
     size: 'small',
     title: ['소프트웨어학부 학생회', 'SW Student Council'],
     summary: ['학과 행사와 채널을 위한 콘텐츠 제작', 'Content for department events and channels'],
-    role: [['홍보부원', 'PR team member'], ['콘텐츠 기획', 'Content planning'], ['비주얼 제작', 'Visual production']],
+    role: [['홍보부원', 'PR team member'], ['카드뉴스 작성', 'Card news writing'], ['홍보물 제작', 'Promotional materials']],
     org: [['연세대학교 미래캠퍼스', 'Yonsei University, Mirae Campus']],
     tools: [],
     timeline: [],
