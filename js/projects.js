@@ -31,25 +31,27 @@ const PROJECTS = [
     size: 'large',
     title: 'The Soft Edit Studios',
     summary: ['미국 시장을 위한 POD Etsy 숍', 'A print-on-demand Etsy shop for the US market'],
-    cover: { src: 'pic/softedit-studios-logo.png', logo: true },
+    cover: { src: 'pic/projects/soft-edit-studios/cover.jpg' },
     role: [['숍 운영', 'Shop owner'], ['상품 디자인', 'Product design'], ['SEO · 시장 조사', 'SEO & market research']],
     tools: ['Etsy', 'Printify', 'eRank', 'Everbee', 'Kittl'],
     timeline: [['2026.03 — 현재', '2026.03 — Present']],
     link: { url: 'https://thesofteditstudios.etsy.com', label: ['Etsy 숍 보기', 'Visit the shop'] },
     context: [
-      ['미국 시장을 타겟으로 한 POD 기반 Etsy 쇼핑몰을 직접 구축하고 성장시켰습니다. 100개 이상의 커스터마이징 가능한 디지털 디자인을 운영하며, 상품 리스팅 전략과 SEO부터 비주얼 제작과 고객 서비스까지 직접 관리합니다.',
-       'Built and scaled a print-on-demand Etsy shop targeting the US market. Manages a catalogue of 100+ customisable digital designs, from listing strategy and SEO to visual production and customer service.'],
-      ['Printify로 이행을 연동하고, eRank와 Everbee로 시장 조사 및 키워드 최적화를 진행합니다.',
+      ['이커머스 비즈니스를 이해하고 직접 경험하는 것을 목표로, 미국 시장을 타겟으로 한 Etsy 쇼핑몰을 직접 구축하고 성장시켰습니다. 150개 이상의 커스터마이징 가능한 디지털 디자인을 운영하며, 상품 리스팅 전략과 SEO부터 비주얼 제작과 고객 서비스까지 직접 관리합니다.',
+       'Built and grew an Etsy shop for the US market to learn e-commerce by running it first-hand. Manages a catalogue of 150+ customisable digital designs, from listing strategy and SEO to visual production and customer service.'],
+      ['Printify로 재고 이행을 연동하고, eRank와 Everbee로 시장 조사 및 키워드 최적화를 진행합니다.',
        'Integrates Printify for fulfilment and uses eRank and Everbee for market research and keyword optimisation.'],
-      ["담요·다이어리·티셔츠 등 여러 카테고리를 시도한 뒤 디자인으로 차별화할 수 있는 '사진 담요' 니치를 발견해 숍 브랜딩을 재정비했고, 같은 방향성으로 카테고리를 넓혀 경쟁력을 키웠습니다.",
-       "After testing several categories (blankets, diaries, t-shirts), found a photo-blanket niche where design could set the shop apart, repositioned the shop's branding around it, and expanded into new categories in the same direction."]
+      ["담요·다이어리·티셔츠 등 여러 카테고리를 시도한 뒤 디자인으로 차별화할 수 있는 '사진 담요' 니치를 발견했습니다. 아기의 개월 수를 기록하며 사진을 찍는 마일스톤 담요입니다. 이를 중심으로 숍 브랜딩을 재정비했고, 같은 방향성으로 카테고리를 넓혀 경쟁력을 키웠습니다.",
+       "After testing several categories (blankets, diaries, t-shirts), found a niche where design could set the shop apart: milestone blankets, used as a backdrop for a baby's monthly photos. Repositioned the shop's branding around it, then expanded into new categories in the same direction."]
     ],
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['숍 메인 화면', 'Shop front'], wide: true },
-      { src: '', caption: ['사진 담요 디자인', 'Photo blanket designs'] },
-      { src: '', caption: ['브랜딩 변화', 'Rebranding'] }
+      { src: 'pic/projects/soft-edit-studios/banner.jpg', caption: ['재정비한 숍 브랜딩', 'The shop after rebranding'], wide: true },
+      { src: 'pic/projects/soft-edit-studios/journal.jpg', caption: ['초기에 시도한 다이어리', 'A journal from the early category tests'] },
+      { src: 'pic/projects/soft-edit-studios/camping-milestone.jpg', caption: ['개월 수를 표시하며 사진을 찍는 마일스톤 담요', 'A milestone blanket for monthly baby photos'] },
+      { src: 'pic/projects/soft-edit-studios/medieval-woven.jpg', caption: ['패치워크 스타일의 직조 담요', 'A patchwork-style woven blanket'] },
+      { src: 'pic/projects/soft-edit-studios/woven-detail.jpg', caption: ['직조 담요의 질감', 'Woven texture up close'] }
     ]
   },
   {
