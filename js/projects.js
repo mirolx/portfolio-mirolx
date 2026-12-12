@@ -31,7 +31,7 @@ const PROJECTS = [
     size: 'large',
     title: 'The Soft Edit Studios',
     summary: ['미국 시장을 위한 POD Etsy 숍', 'A print-on-demand Etsy shop for the US market'],
-    cover: { src: 'pic/projects/soft-edit-studios/cover.jpg' },
+    cover: { src: 'pic/softedit-studios-logo.png', logo: true },
     role: [['숍 운영', 'Shop owner'], ['상품 디자인', 'Product design'], ['SEO · 시장 조사', 'SEO & market research']],
     tools: ['Etsy', 'Printify', 'eRank', 'Everbee', 'Kittl'],
     timeline: [['2026.03 — 현재', '2026.03 — Present']],
@@ -100,7 +100,7 @@ const PROJECTS = [
     size: 'large',
     title: 'Camp Half-Blood',
     summary: ['책 속 캠프를 브라우저 3D 세계로', 'A fictional camp as a 3D world in the browser'],
-    cover: { src: '' },
+    cover: { src: 'pic/projects/camp-half-blood/cover.jpg' },
     role: [['팬 프로젝트', 'Fan project']],
     tools: ['three.js', 'Blender', 'JavaScript', 'Vite'],
     timeline: ['2026.11'],
@@ -114,9 +114,13 @@ const PROJECTS = [
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['캠프 전경', 'The camp'], wide: true },
-      { src: '', caption: ['캐빈 테스트', 'Cabin quiz'] },
-      { src: '', caption: ['캠프파이어', 'Campfire'] }
+      { src: 'pic/projects/camp-half-blood/overview.jpg', caption: ['캠프 전경', 'The camp from above'], wide: true },
+      { src: 'pic/projects/camp-half-blood/quiz.jpg', caption: ['부모 신을 정하는 12문항 캐빈 테스트', 'The 12-question cabin quiz'] },
+      { src: 'pic/projects/camp-half-blood/claiming.jpg', caption: ['신의 상징이 머리 위에 떠오르는 인정 장면', 'Claimed: the god’s symbol appears overhead'] },
+      { src: 'pic/projects/camp-half-blood/training.jpg', caption: ['훈련장의 활쏘기', 'Archery at the training ground'] },
+      { src: 'pic/projects/camp-half-blood/pegasus.jpg', caption: ['페가수스를 타고 나는 캠퍼', 'A camper in flight on a pegasus'] },
+      { src: 'pic/projects/camp-half-blood/dinner.jpg', caption: ['해 질 녘 식당에서의 저녁', 'Dinner at the pavilion at sunset'] },
+      { src: 'pic/projects/camp-half-blood/campfire.jpg', caption: ['하루를 마무리하는 캠프파이어', 'The campfire that ends the day'] }
     ]
   },
   {
