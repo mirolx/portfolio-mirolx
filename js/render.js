@@ -22,7 +22,8 @@ const cardVisual = p => `
       : placeholder(['이미지 준비 중', 'Image coming soon'])}
   </span>`;
 
-// Small cards have no picture: role and period fill the bottom instead
+// Small cards, and any project without a cover, have no picture: role and period fill the bottom instead
+const isText = p => p.size === 'small' || !p.cover;
 const smallMeta = p => {
   const items = [...(p.role || []), ...(p.timeline || [])].map(pair);
   return t('span', [0, 1].map(lang => items.map(i => i[lang]).join(' · ')), 'class="work-card-meta"');
@@ -31,7 +32,7 @@ const smallMeta = p => {
 const grid = document.getElementById('workGrid');
 if (grid) {
   grid.innerHTML = PROJECTS.map(p => `
-    <a class="work-card is-${p.size} reveal" href="${projectUrl(p)}">
+    <a class="work-card is-${p.size}${isText(p) ? ' is-text' : ''} reveal" href="${projectUrl(p)}">
       <div class="work-card-head">
         <div class="work-card-text">
           ${t('h3', p.title)}
@@ -39,7 +40,7 @@ if (grid) {
         </div>
         <span class="work-card-arrow">${ARROW}</span>
       </div>
-      ${p.size === 'small' ? smallMeta(p) : cardVisual(p)}
+      ${isText(p) ? smallMeta(p) : cardVisual(p)}
     </a>`).join('');
 }
 

@@ -521,7 +521,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .work-card.is-large  { grid-column: span 4; }
 .work-card.is-half   { grid-column: span 3; }
 .work-card.is-medium { grid-column: span 2; }
-.work-card.is-small  { grid-column: span 2; grid-row: span 1; justify-content: space-between; padding-bottom: clamp(1.2rem, 2vw, 1.9rem); }
+.work-card.is-small  { grid-column: span 2; grid-row: span 1; }
+.work-card.is-text   { justify-content: space-between; padding-bottom: clamp(1.2rem, 2vw, 1.9rem); }
 .is-small .work-card-head { padding-bottom: 0; border-bottom: 0; }
 .is-small h3 { font-size: clamp(1.2rem, 1.7vw, 1.5rem); }
 .is-small .work-card-sub { font-size: 1rem; }
@@ -837,7 +838,7 @@ main {
 @media (max-width: 760px) {
   .work-grid { display: flex; flex-direction: column; }
   .work-card { aspect-ratio: 1 / 1; }
-  .work-card.is-small { aspect-ratio: auto; gap: 1.5rem; }
+  .work-card.is-text { aspect-ratio: auto; gap: 1.5rem; }
   .nav-logo { display: none; }
 
   .case-page { padding-top: calc(var(--nav-h) + 2.5rem); }

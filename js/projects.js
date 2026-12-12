@@ -12,7 +12,8 @@
              large+small 2개(위아래로 쌓임)
    title     제목. 한/영이 같으면 글자 하나, 다르면 [한국어, 영어]
    summary   카드와 상세 상단의 한 줄 설명 [한국어, 영어]
-   cover     카드 이미지 { src, logo }. src가 없으면 "이미지 준비 중" 자리로 표시
+   cover     카드 이미지 { src, logo }. src가 없으면 "이미지 준비 중" 자리로 표시.
+             cover 줄을 아예 빼면 사진 없이 글자만 있는 카드
              narrow 는 1000px 이하 화면에서 대신 쓸 세로형 이미지 (선택)
              logo: true 는 로고처럼 여백을 두고 가운데 배치 (scale 로 크기 조절).
              로고는 배경이 투명한 png 로 넣어 주세요
@@ -225,7 +226,6 @@ const PROJECTS = [
     size: 'medium',
     title: ['맥길 대학교 교환학생', 'McGill University Exchange'],
     summary: ['몬트리올에서 보낸 소프트웨어 공학 교환 학기', 'A software engineering semester in Montreal'],
-    cover: { src: 'pic/projects/mcgill-exchange/logo.png', logo: true, scale: 1.3 },
     role: [['교환학생', 'Exchange student']],
     org: [['맥길 대학교', 'McGill University'], ['캐나다 몬트리올', 'Montreal, Canada']],
     tools: [],
