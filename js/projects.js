@@ -73,9 +73,8 @@ const PROJECTS = [
     process: [],
     result: [],
     images: [
-      { src: '', caption: ['로고 리디자인 전후', 'Logo before and after'], wide: true },
-      { src: '', caption: ['카드뉴스', 'Card news'] },
-      { src: '', caption: ['신입 모집 홍보물', 'Recruitment materials'] }
+      { src: 'pic/projects/y-cert/logo-before.png', caption: ['리디자인 전 로고', 'Logo before the redesign'] },
+      { src: 'pic/projects/y-cert/logo-after.png', caption: ['리디자인 후 로고', 'Logo after the redesign'] }
     ]
   },
   {
