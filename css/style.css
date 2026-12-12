@@ -579,7 +579,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   max-width: 62%;
   max-height: 68%;
   object-fit: contain;
-  mix-blend-mode: multiply;
   transform: scale(var(--logo-scale, 1));
 }
 
@@ -768,6 +767,9 @@ main {
   font-size: 0.85rem;
   color: rgba(255,255,255,0.55);
 }
+
+.footer-credit { transition: color var(--t-fast); }
+.footer-credit:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* "Click to copy email" pill — follows the cursor over the name */
 .copy-pill {

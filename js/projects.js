@@ -14,7 +14,8 @@
    summary   카드와 상세 상단의 한 줄 설명 [한국어, 영어]
    cover     카드 이미지 { src, logo }. src가 없으면 "이미지 준비 중" 자리로 표시
              narrow 는 1000px 이하 화면에서 대신 쓸 세로형 이미지 (선택)
-             logo: true 는 로고처럼 여백을 두고 가운데 배치 (scale 로 크기 조절)
+             logo: true 는 로고처럼 여백을 두고 가운데 배치 (scale 로 크기 조절).
+             로고는 배경이 투명한 png 로 넣어 주세요
    role / org / timeline   상세 왼쪽 정보. 각 줄은 문자열 또는 [한국어, 영어]
    tools     사용한 도구
    link      { url, label }
@@ -60,7 +61,7 @@ const PROJECTS = [
     size: 'medium',
     title: ['Y-CERT 홍보부장', 'Y-CERT PR Director'],
     summary: ['사이버보안 동아리의 브랜드 리프레시', 'A brand refresh for a cybersecurity club'],
-    cover: { src: 'pic/ycert-logo.jpg', logo: true, scale: 1.7 },
+    cover: { src: 'pic/projects/y-cert/logo.png', logo: true, scale: 1.7 },
     role: [['홍보부장', 'PR Director'], ['브랜드 아이덴티티', 'Brand identity'], ['로고 디자인', 'Logo design'], ['카드뉴스', 'Card news']],
     org: [['연세대학교 미래캠퍼스', 'Yonsei University, Mirae Campus']],
     tools: ['Figma', 'Canva'],
