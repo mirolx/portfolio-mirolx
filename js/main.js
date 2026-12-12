@@ -40,44 +40,24 @@ document.querySelectorAll('.lang-opt').forEach(btn => {
 });
 
 /* ===========================
-   Navigation — scroll shadow
-   =========================== */
-const nav = document.getElementById('nav');
-
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
-}, { passive: true });
-
-/* ===========================
-   Mobile menu
-   =========================== */
-const navToggle = document.getElementById('navToggle');
-const navLinks  = document.getElementById('navLinks');
-
-if (navToggle) {
-  navToggle.addEventListener('click', () => {
-    navToggle.classList.toggle('active');
-    navLinks.classList.toggle('open');
-  });
-  navLinks.querySelectorAll('a').forEach(a =>
-    a.addEventListener('click', () => {
-      navToggle.classList.remove('active');
-      navLinks.classList.remove('open');
-    })
-  );
-}
-
-/* ===========================
    Nav pill + scroll-spy
    Sliding hover indicator; the resting position follows the section in view.
    =========================== */
+const nav = document.getElementById('nav');
+const onNavScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+window.addEventListener('scroll', onNavScroll, { passive: true });
+onNavScroll();
+
+const navLinks = document.getElementById('navLinks');
 const navAnchors = [...navLinks.querySelectorAll('a')];
 const navPill = document.createElement('span');
 navPill.className = 'nav-pill';
 navPill.setAttribute('aria-hidden', 'true');
 navLinks.prepend(navPill);
 
-let activeLink = navAnchors[0];
+// project.html has none of the page sections, so "Projects" stays highlighted there
+const isDetail = !!document.getElementById('projectDetail');
+let activeLink = navAnchors.find(a => isDetail && a.hash === '#projects') || navAnchors[0];
 let hovering = false;
 
 function movePill(target, animate = true) {
@@ -116,27 +96,28 @@ document.querySelectorAll('.lang-opt').forEach(btn =>
 
 // Scroll-spy: the last section whose top has passed ~45% of the viewport is "current"
 const spyTargets = navAnchors
-  .map(a => ({ link: a, section: document.querySelector(a.getAttribute('href')) }))
+  .map(a => ({ link: a, section: document.querySelector(a.hash) }))
   .filter(t => t.section);
 
 let spyLocked = false;
 let spyCurrent = null;
 
-function runSpy(animate = true) {
-  if (spyLocked) return;
+function runSpy(animate = true, updateUrl = true) {
+  if (spyLocked || isDetail) return;
   const line = window.innerHeight * 0.45;
   let current = spyTargets[0];
   spyTargets.forEach(t => { if (t.section.getBoundingClientRect().top <= line) current = t; });
   if (current === spyCurrent) return;
   spyCurrent = current;
   setActive(current.link, animate);
+  if (!updateUrl) return;
   const id = current.section.id;
   history.replaceState(null, '', id === 'home' ? location.pathname + location.search : '#' + id);
 }
 window.addEventListener('scroll', () => runSpy(), { passive: true });
 
 // Clicking a link jumps straight to that item; ignore the sections passed on the way
-navAnchors.forEach(a => a.addEventListener('click', () => {
+if (!isDetail) navAnchors.forEach(a => a.addEventListener('click', () => {
   spyLocked = true;
   setActive(a);
   const unlock = () => { spyLocked = false; runSpy(); };
@@ -145,8 +126,13 @@ navAnchors.forEach(a => a.addEventListener('click', () => {
 }));
 
 // Initial state (also covers loading with a #hash or a restored scroll position)
-runSpy(false);
-window.addEventListener('load', () => runSpy(false));
+if (isDetail) setActive(activeLink, false);
+// Leave the URL alone here: rewriting it before the browser has jumped to its #hash cancels that jump
+runSpy(false, false);
+window.addEventListener('load', () => {
+  runSpy(false, false);
+  setTimeout(() => document.documentElement.classList.add('smooth'), 100);
+});
 
 /* ===========================
    Page transitions

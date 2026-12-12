@@ -1,0 +1,231 @@
+/* ==========================================================================
+   프로젝트 내용은 전부 이 파일에서 관리합니다.
+   배열 순서 = 메인 그리드 순서. 카드와 상세 페이지(project.html?id=...)가 함께 바뀝니다.
+
+   id        주소에 쓰이는 이름 (영문 소문자와 - 만)
+   size      그리드에서 차지하는 크기 (한 줄 = 6칸)
+               large   4칸  사진이 좋은 대표작
+               half    3칸
+               medium  2칸
+               small   2칸, 높이 절반. 사진 없이 글자만 (cover 불필요)
+             한 줄이 6칸이 되게 조합하면 빈칸이 없습니다: large+medium, half+half,
+             large+small 2개(위아래로 쌓임)
+   title     제목. 한/영이 같으면 글자 하나, 다르면 [한국어, 영어]
+   summary   카드와 상세 상단의 한 줄 설명 [한국어, 영어]
+   cover     카드 이미지 { src, logo }. src가 없으면 "이미지 준비 중" 자리로 표시
+             logo: true 는 로고처럼 여백을 두고 가운데 배치 (scale 로 크기 조절)
+   role / org / timeline   상세 왼쪽 정보. 각 줄은 문자열 또는 [한국어, 영어]
+   tools     사용한 도구
+   link      { url, label }
+   context   배경과 한 일. 문단 배열
+   process   과정. 문단 배열 (비우면 숨김)
+   result    결과. 문단 배열 (비우면 숨김)
+   images    상세 이미지 { src, caption, wide }. src가 비어 있으면 자리만 표시
+             wide: true 는 가로 전체 폭
+
+   이미지는 pic/projects/<id>/ 폴더에 넣고 경로를 적어 주세요.
+   ========================================================================== */
+const PROJECTS = [
+  {
+    id: 'soft-edit-studios',
+    size: 'large',
+    title: 'The Soft Edit Studios',
+    summary: ['미국 시장을 위한 POD Etsy 숍', 'A print-on-demand Etsy shop for the US market'],
+    cover: { src: 'pic/softedit-studios-logo.png', logo: true },
+    role: [['숍 운영', 'Shop owner'], ['상품 디자인', 'Product design'], ['SEO · 시장 조사', 'SEO & market research']],
+    tools: ['Etsy', 'Printify', 'eRank', 'Everbee', 'Kittl'],
+    timeline: [['2026.03 — 현재', '2026.03 — Present']],
+    link: { url: 'https://thesofteditstudios.etsy.com', label: ['Etsy 숍 보기', 'Visit the shop'] },
+    context: [
+      ['미국 시장을 타겟으로 한 POD 기반 Etsy 쇼핑몰을 직접 구축하고 성장시켰습니다. 100개 이상의 커스터마이징 가능한 디지털 디자인을 운영하며, 상품 리스팅 전략과 SEO부터 비주얼 제작과 고객 서비스까지 직접 관리합니다.',
+       'Built and scaled a print-on-demand Etsy shop targeting the US market. Manages a catalogue of 100+ customisable digital designs, from listing strategy and SEO to visual production and customer service.'],
+      ['Printify로 이행을 연동하고, eRank와 Everbee로 시장 조사 및 키워드 최적화를 진행합니다.',
+       'Integrates Printify for fulfilment and uses eRank and Everbee for market research and keyword optimisation.'],
+      ["담요·다이어리·티셔츠 등 여러 카테고리를 시도한 뒤 디자인으로 차별화할 수 있는 '사진 담요' 니치를 발견해 숍 브랜딩을 재정비했고, 같은 방향성으로 카테고리를 넓혀 경쟁력을 키웠습니다.",
+       "After testing several categories (blankets, diaries, t-shirts), found a photo-blanket niche where design could set the shop apart, repositioned the shop's branding around it, and expanded into new categories in the same direction."]
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['숍 메인 화면', 'Shop front'], wide: true },
+      { src: '', caption: ['사진 담요 디자인', 'Photo blanket designs'] },
+      { src: '', caption: ['브랜딩 변화', 'Rebranding'] }
+    ]
+  },
+  {
+    id: 'y-cert',
+    size: 'medium',
+    title: ['Y-CERT 홍보부장', 'Y-CERT PR Director'],
+    summary: ['사이버보안 동아리의 브랜드 리프레시', 'A brand refresh for a cybersecurity club'],
+    cover: { src: 'pic/ycert-logo.jpg', logo: true, scale: 1.7 },
+    role: [['홍보부장', 'PR Director'], ['브랜드 아이덴티티', 'Brand identity'], ['로고 디자인', 'Logo design'], ['카드뉴스', 'Card news']],
+    org: [['연세대학교 미래캠퍼스', 'Yonsei University, Mirae Campus']],
+    tools: ['Figma', 'Canva'],
+    timeline: [],
+    context: [
+      ['연세대학교 사이버보안 동아리 Y-CERT의 홍보 및 시각 커뮤니케이션을 총괄했습니다.',
+       "Directed public relations and visual communications for Y-CERT, Yonsei University's cybersecurity club."],
+      ['로고 리디자인을 포함한 전면적인 브랜드 아이덴티티 리프레시를 이끌었고, 동아리 행사 및 신입 모집을 위한 카드뉴스와 홍보물을 제작했습니다.',
+       'Led a full brand identity refresh, including a logo redesign, and produced card news and promotional materials for club events and recruitment campaigns.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['로고 리디자인 전후', 'Logo before and after'], wide: true },
+      { src: '', caption: ['카드뉴스', 'Card news'] },
+      { src: '', caption: ['신입 모집 홍보물', 'Recruitment materials'] }
+    ]
+  },
+  {
+    id: 'sw-student-council',
+    size: 'small',
+    title: ['소프트웨어학부 학생회', 'SW Student Council'],
+    summary: ['학과 행사와 채널을 위한 콘텐츠 제작', 'Content for department events and channels'],
+    role: [['홍보부원', 'PR team member'], ['콘텐츠 기획', 'Content planning'], ['비주얼 제작', 'Visual production']],
+    org: [['연세대학교 미래캠퍼스', 'Yonsei University, Mirae Campus']],
+    tools: [],
+    timeline: [],
+    context: [
+      ['소프트웨어학부 학생회 홍보부원으로 활동했습니다. 학과 행사, 워크숍, 학생 커뮤니케이션 전반의 콘텐츠 기획과 비주얼 제작을 이끌었고, 학과의 외부 채널에 일관된 시각 언어를 구축했습니다.',
+       "Served as a member of the Public Relations team for the Software Engineering Student Council. Led content planning and visual production across academic events, workshops, and student communications, developing a consistent visual language for the department's public-facing channels."]
+    ],
+    process: [],
+    result: [],
+    images: []
+  },
+  {
+    id: 'camp-half-blood',
+    size: 'large',
+    title: 'Camp Half-Blood',
+    summary: ['책 속 캠프를 브라우저 3D 세계로', 'A fictional camp as a 3D world in the browser'],
+    cover: { src: '' },
+    role: [['팬 프로젝트', 'Fan project']],
+    tools: ['three.js', 'Blender', 'JavaScript', 'Vite'],
+    timeline: ['2026.11'],
+    link: { url: 'https://camp-halfblood.vercel.app', label: ['캠프 들어가기', 'Enter the camp'] },
+    context: [
+      ['퍼시 잭슨 시리즈의 오랜 팬으로서, 책을 읽으며 상상만 하던 캠프 하프블러드를 브라우저 속 3D 세계로 직접 만든 팬 프로젝트입니다.',
+       'A fan project born from years of loving the Percy Jackson series, turning the Camp Half-Blood I had only imagined while reading into a 3D world in the browser.'],
+      ['12문항 캐빈 테스트로 11개 캐빈 가운데 부모 신이 정해지고, 인정 장면을 거쳐 내 캐빈에서 시작하는 캠프의 하루(새벽부터 캠프파이어까지 6개 장면, 약 10분)를 지켜봅니다.',
+       'A 12-question cabin quiz picks your godly parent from 11 cabins, and after the claiming you watch a day at camp unfold from your own cabin: 6 scenes from dawn to campfire, about 10 minutes.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['캠프 전경', 'The camp'], wide: true },
+      { src: '', caption: ['캐빈 테스트', 'Cabin quiz'] },
+      { src: '', caption: ['캠프파이어', 'Campfire'] }
+    ]
+  },
+  {
+    id: 'ai-content-evaluator',
+    size: 'small',
+    title: ['AI 콘텐츠 평가자', 'AI Content Evaluator'],
+    summary: ['한국어와 영어로 AI 응답의 품질을 평가', 'Bilingual quality evaluation of AI responses'],
+    role: [['프리랜서 평가자', 'Freelance evaluator']],
+    org: ['DataAnnotation.tech', 'Outlier', ['원격 근무', 'Remote']],
+    tools: [],
+    timeline: ['2026.06 — 2026.09'],
+    context: [
+      ['영어 및 한국어로 다양한 유형의 AI 생성 응답을 평가하고 개선했습니다.',
+       'Evaluated and refined AI-generated responses across diverse task types in English and Korean.'],
+      ['대규모 언어 모델 학습 데이터 파이프라인을 위한 이중 언어 품질 평가를 수행했습니다.',
+       'Provided bilingual quality assessments to support large language model training data pipelines.'],
+      ['선별적 심사 과정을 통해 합류했습니다.',
+       'Onboarded through a competitive screening process with a selective acceptance rate.']
+    ],
+    process: [],
+    result: [],
+    images: []
+  },
+  {
+    id: 'softeditools',
+    size: 'half',
+    title: 'SoftEdiTools',
+    summary: ['9가지 기능을 담은 온라인 유틸리티 모음', 'Nine simple online tools in one place'],
+    cover: { src: '' },
+    role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build'], ['배포 · SEO', 'Launch & SEO']],
+    tools: ['Claude Code', 'Vercel'],
+    timeline: ['2026'],
+    link: { url: 'https://softeditools.com', label: ['사이트 보기', 'Visit site'] },
+    context: [
+      ['AI 어시스턴트(Claude Code)와의 협업을 통해 아이디어를 빠르게 MVP로 구현한 1인 유틸리티 SaaS 프로젝트입니다. 9가지 유틸리티 기능을 기획·구현하고, Vercel을 통한 배포와 SEO 설정까지 서비스 런칭 과정을 직접 수행했습니다.',
+       'A solo-built utility SaaS web app developed in collaboration with AI (Claude Code). Planned and implemented 9 utility features, and handled deployment via Vercel and SEO setup end to end.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['메인 화면', 'Home'], wide: true },
+      { src: '', caption: ['도구 화면', 'A tool in use'] },
+      { src: '', caption: ['모바일 화면', 'Mobile'] }
+    ]
+  },
+  {
+    id: 'creator-dashboard',
+    size: 'half',
+    title: 'Creator Dashboard',
+    summary: ['콘텐츠 기획부터 업로드까지 한곳에서', 'From content idea to upload in one place'],
+    cover: { src: '' },
+    role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
+    tools: ['Next.js', 'React', 'TypeScript', 'Supabase', 'YouTube Data API'],
+    timeline: ['2026'],
+    link: { url: 'https://content-dashboard1.vercel.app', label: ['사이트 보기', 'Visit site'] },
+    context: [
+      ['유튜브·인스타그램 콘텐츠 기획과 일정 관리를 노션으로 하다가, 필요에 맞춰 AI와 협업해 직접 만든 올인원 크리에이터 워크플로우 대시보드입니다.',
+       'An all-in-one creator workflow dashboard, built in collaboration with AI after outgrowing Notion for YouTube and Instagram content planning.'],
+      ['업로드 일정과 체크리스트, 칸반 형태의 편집 진행 상태 관리, YouTube Data API 기반 트렌드 추천, 아이디어·레퍼런스·해시태그 보관 기능을 하나로 통합했습니다.',
+       'Combines upload schedules and checklists, kanban-style editing progress tracking, YouTube Data API-based trend recommendations, and idea, reference and hashtag storage in a single tool.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['대시보드', 'Dashboard'], wide: true },
+      { src: '', caption: ['편집 진행 칸반', 'Editing kanban'] },
+      { src: '', caption: ['트렌드 추천', 'Trend recommendations'] }
+    ]
+  },
+  {
+    id: 'prize-pilot',
+    size: 'medium',
+    title: 'Prize Pilot',
+    summary: ['공모전 수집부터 초안 검수까지 자동화', 'Automating contests from discovery to draft review'],
+    cover: { src: '' },
+    role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
+    tools: ['Python', 'Next.js', 'Supabase', 'Claude API', 'GitHub Actions'],
+    timeline: ['2026.11'],
+    context: [
+      ['Python 크롤러로 위비티·씽굿·링커리어·요즘것들·연세대 미래캠퍼스 공지 5곳의 공모전을 GitHub Actions로 주 1회 자동 수집하고, 여러 사이트에 중복 게시된 공모전을 하나로 병합합니다.',
+       'A Python crawler collects contests from 5 sources (Wevity, ThinkContest, Linkareer, Allforyoung, Yonsei Mirae notices) once a week via GitHub Actions, merging duplicates posted across sites.'],
+      ['Claude AI로 요구사항 추출, 초안 작성, 검수를 자동화했습니다.',
+       'Requirement extraction, first drafts and review are automated with Claude AI.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['공모전 목록', 'Contest list'], wide: true },
+      { src: '', caption: ['자동화 흐름', 'Automation flow'] },
+      { src: '', caption: ['초안 작성과 검수', 'Drafting and review'] }
+    ]
+  },
+  {
+    id: 'mcgill-exchange',
+    size: 'large',
+    title: ['맥길 대학교 교환학생', 'McGill University Exchange'],
+    summary: ['몬트리올에서 보낸 소프트웨어 공학 교환 학기', 'A software engineering semester in Montreal'],
+    cover: { src: '' },
+    role: [['교환학생', 'Exchange student']],
+    org: [['맥길 대학교', 'McGill University'], ['캐나다 몬트리올', 'Montreal, Canada']],
+    tools: [],
+    timeline: ['2025.12 — 2026.04'],
+    context: [
+      ['캐나다 몬트리올의 맥길 대학교 교환학생 프로그램에 참가했습니다. 소프트웨어 공학 수업에서 다양한 국제적 관점과 교류하며 이중 언어 다문화 도시에서의 일상을 경험하고 기술적 역량과 문화적 감각을 함께 넓혔습니다.',
+       'Participated in an academic exchange at McGill University in Montreal, Canada. Engaged with diverse international perspectives in software engineering coursework while navigating daily life in a bilingual, multicultural city, broadening both technical knowledge and cultural fluency.']
+    ],
+    process: [],
+    result: [],
+    images: [
+      { src: '', caption: ['캠퍼스', 'Campus'] },
+      { src: '', caption: ['몬트리올', 'Montreal'] }
+    ]
+  }
+];
