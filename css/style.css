@@ -8,6 +8,14 @@
   font-style: normal;
   font-display: swap;
 }
+/* Only the Medium cut is shipped; the weight range stops browsers from faking a bold */
+@font-face {
+  font-family: 'NEXON Lv2 Gothic';
+  src: url('../fonts/NEXONLv2Gothic-Medium.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* ===========================
    Variables
@@ -25,9 +33,9 @@
   --accent-dim:   rgba(10,10,10,0.25);
 
   --font-sans: 'Pretendard Variable', Pretendard, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-head: var(--font-sans);
+  --font-head: 'NEXON Lv2 Gothic', var(--font-sans);  /* 제목, 부제목, 메뉴, 홈 화면 */
   --font-body: var(--font-sans);
-  --font-hand: 'Sejong Geulggot', var(--font-sans);  /* 이름과 로고에만 사용 */
+  --font-hand: 'Sejong Geulggot', var(--font-sans);  /* 푸터 이름에만 사용 */
 
   --footer-bg: #0A0A0B;
   --pill:      #FFD000;
@@ -76,6 +84,11 @@ h1, h2, h3, h4 {
 }
 p, li { word-break: keep-all; overflow-wrap: break-word; }
 
+/* Subheadings, the top bar and everything on the home screen share the heading font */
+.nav, .hero, .hero .btn,
+.page-header-eyebrow, .page-header-sub, .section-label,
+.work-card-sub, .case-sub, .case-next strong { font-family: var(--font-head); }
+
 /* ===========================
    Layout
    =========================== */
@@ -115,7 +128,6 @@ p, li { word-break: keep-all; overflow-wrap: break-word; }
 .nav-logo {
   position: absolute;
   left: var(--gutter);
-  font-family: var(--font-hand);
   font-size: 1.45rem;
   letter-spacing: 0.04em;
   pointer-events: auto;
@@ -261,8 +273,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 
 .hero-name {
-  font-family: var(--font-hand);
-  font-size: clamp(3rem, 10vw, 8rem);
+  font-size: clamp(2.2rem, 11.5vw, 8rem);
   font-weight: 400;
   line-height: 1;
   letter-spacing: -0.01em;
@@ -426,7 +437,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
    =========================== */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
 .skill-cat h3 {
-  font-family: var(--font-body);
   font-size: 0.85rem;
   color: var(--text-muted);
   margin-bottom: 1.5rem;
@@ -504,6 +514,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   border-radius: var(--r-inner) var(--r-inner) 0 0;
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
+.work-card-visual picture { display: contents; }
 .work-card-visual img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .work-card-visual.is-logo {
   display: grid;

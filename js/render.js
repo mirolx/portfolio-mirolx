@@ -18,7 +18,7 @@ const projectUrl = p => `project.html?id=${encodeURIComponent(p.id)}`;
 const cardVisual = p => `
   <span class="work-card-visual${p.cover.logo ? ' is-logo' : ''}">
     ${p.cover.src
-      ? `<img src="${esc(p.cover.src)}" alt="" loading="lazy"${p.cover.scale ? ` style="--logo-scale:${p.cover.scale}"` : ''}>`
+      ? `<picture>${p.cover.narrow ? `<source media="(max-width: 1000px)" srcset="${esc(p.cover.narrow)}">` : ''}<img src="${esc(p.cover.src)}" alt="" loading="lazy"${p.cover.scale ? ` style="--logo-scale:${p.cover.scale}"` : ''}></picture>`
       : placeholder(['이미지 준비 중', 'Image coming soon'])}
   </span>`;
 

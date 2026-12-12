@@ -13,6 +13,7 @@
    title     제목. 한/영이 같으면 글자 하나, 다르면 [한국어, 영어]
    summary   카드와 상세 상단의 한 줄 설명 [한국어, 영어]
    cover     카드 이미지 { src, logo }. src가 없으면 "이미지 준비 중" 자리로 표시
+             narrow 는 1000px 이하 화면에서 대신 쓸 세로형 이미지 (선택)
              logo: true 는 로고처럼 여백을 두고 가운데 배치 (scale 로 크기 조절)
    role / org / timeline   상세 왼쪽 정보. 각 줄은 문자열 또는 [한국어, 영어]
    tools     사용한 도구
@@ -197,10 +198,10 @@ const PROJECTS = [
   },
   {
     id: 'prize-pilot',
-    size: 'medium',
+    size: 'large',
     title: 'Prize Pilot',
     summary: ['공모전 수집, 관리 대시보드', 'A dashboard for collecting and managing contests'],
-    cover: { src: 'pic/projects/prize-pilot/cover.jpg' },
+    cover: { src: 'pic/projects/prize-pilot/cover.jpg', narrow: 'pic/projects/prize-pilot/cover-narrow.jpg' },
     role: [['1인 프로젝트', 'Solo project'], ['기획 · 구현', 'Planning & build']],
     tools: ['Python', 'Next.js', 'Supabase', 'Claude API', 'GitHub Actions'],
     timeline: ['2026.11'],
@@ -220,10 +221,10 @@ const PROJECTS = [
   },
   {
     id: 'mcgill-exchange',
-    size: 'large',
+    size: 'medium',
     title: ['맥길 대학교 교환학생', 'McGill University Exchange'],
     summary: ['몬트리올에서 보낸 소프트웨어 공학 교환 학기', 'A software engineering semester in Montreal'],
-    cover: { src: 'pic/projects/mcgill-exchange/logo.png', logo: true },
+    cover: { src: 'pic/projects/mcgill-exchange/logo.png', logo: true, scale: 1.3 },
     role: [['교환학생', 'Exchange student']],
     org: [['맥길 대학교', 'McGill University'], ['캐나다 몬트리올', 'Montreal, Canada']],
     tools: [],
