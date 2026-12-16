@@ -133,7 +133,7 @@ const PROJECTS = [
     role: [['프리랜서 평가자', 'Freelance evaluator']],
     org: ['DataAnnotation.tech', 'Outlier', ['원격 근무', 'Remote']],
     tools: [],
-    timeline: ['2026.06 — 2026.09'],
+    timeline: [['2026.06 — 현재', '2026.06 — Present']],
     context: [
       ['DataAnnotation과 Outlier에서 한·영 이중언어 평가자로 일하며, 대규모 언어 모델 학습에 쓰이는 AI 응답의 품질을 평가하고 개선했습니다. 선별적 심사 과정을 거쳐 합류했습니다.',
        'Worked as a bilingual Korean–English evaluator for DataAnnotation and Outlier, evaluating and refining AI responses used to train large language models. Joined through a selective screening process.'],
